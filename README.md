@@ -1,1 +1,1 @@
-# 09_zad3
+Stan przełączników (`CheckBox`) oraz pola tekstowego jest utrzymywany wyłącznie w pamięci operacyjnej (RAM) w polach obiektu aktywności (`MainActivity`) i widoków w hierarchii UI. Po zamknięciu aplikacji lub zniszczeniu aktywności przez system pamięć ta jest zwalniana, a przy ponownym uruchomieniu tworzona jest nowa instancja aktywności z domyślnym stanem kontrolek. Trwałe zachowanie ustawień po zamknięciu aplikacji wymaga zapisu np. w `SharedPreferences` / `DataStore` lub bazie danych.
