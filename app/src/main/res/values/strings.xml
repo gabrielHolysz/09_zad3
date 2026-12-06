@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Pasek</string>
+    <string name="title_about">O aplikacji</string>
+
+    <string name="action_share">Udostępnij</string>
+    <string name="action_clear">Wyczyść</string>
+    <string name="action_about">O aplikacji</string>
+    <string name="action_reset_defaults">Przywróć domyślne</string>
+
+    <string name="nav_form">Formularz</string>
+    <string name="nav_settings">Ustawienia</string>
+
+    <string name="label_name">Imię i nazwisko</string>
+    <string name="hint_name">Jan Kowalski</string>
+    <string name="setting_notifications">Powiadomienia</string>
+    <string name="setting_dark">Tryb ciemny</string>
+    <string name="setting_sound">Dźwięk</string>
+    <string name="setting_autosave">Automatyczny zapis</string>
+
+    <string name="active_options_prefix">Włączone opcje:</string>
+    <string name="no_active_options">Włączone opcje: brak</string>
+
+    <string name="reset_dialog_title">Przywrócić domyślne?</string>
+    <string name="reset_dialog_message">Wszystkie przełączniki wrócą do stanu początkowego.</string>
+    <string name="reset_confirm">Przywróć</string>
+    <string name="reset_cancel">Anuluj</string>
+    <string name="defaults_restored">Przywrócono ustawienia domyślne</string>
+
+    <string name="about_text">Aplikacja szkoleniowa.\nTechnik programista, klasa 5.</string>
+    <string name="cleared">Wyczyszczono</string>
+    <string name="share_via">Udostępnij przez</string>
+    <string name="error_no_app">Brak aplikacji do obsługi tej czynności</string>
+    <string name="nothing_to_share">Najpierw wpisz imię</string>
+</resources>
